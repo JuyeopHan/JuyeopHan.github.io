@@ -19,14 +19,38 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
   {% endif %}
 {% endfor %}
 
-## Publications
+## Journals
 
 {% for post in site.publications reversed %}
-  {% if post.status == "published" or post.status == "to appear" or post.status == "accepted" %}
-    {% unless post.type contains "thesis" %}
+  {% if post.type contains "journal" %}
+    {% if post.status == "published" or post.status == "to appear" or post.status == "accepted" %}
       {% if post.include_on_website %}
         {% include publication-single.html %}
       {% endif %}
-    {% endunless %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+
+## Conferences
+
+{% for post in site.publications reversed %}
+  {% if post.type contains "conference" %}
+    {% if post.status == "published" or post.status == "to appear" or post.status == "accepted" %}
+      {% if post.include_on_website %}
+        {% include publication-single.html %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+
+## Workshops
+
+{% for post in site.publications reversed %}
+  {% if post.type contains "workshop" %}
+    {% if post.status == "published" or post.status == "to appear" or post.status == "accepted" %}
+      {% if post.include_on_website %}
+        {% include publication-single.html %}
+      {% endif %}
+    {% endif %}
   {% endif %}
 {% endfor %}

@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<a class="cv-download" href="https://JuyeopHan.github.io/files/CV_JuyeopHan_20260320.pdf" target="_blank">
+<a class="cv-download" href="https://JuyeopHan.github.io/files/CV_JuyeopHan_20260716.pdf" target="_blank">
   <i class="fas fa-download"></i> Download Full CV (PDF)
 </a>
 
@@ -45,7 +45,8 @@ redirect_from:
     <div class="cv-timeline__item">
       <h3>Autonomy and Embedded Robotics Accelerated Lab, MIT</h3>
       <div class="cv-timeline__meta">Graduate Research Assistant &bull; 2023 – Present</div>
-      <div class="cv-timeline__detail">Researched principled uncertainty quantification methods for generative models and applied them to vision-language-action (VLA) models and world models. </div>
+      <div class="cv-timeline__detail">Researched uncertainty quantification and compression for generative models to improve reliability and efficiency in
+robotics applications, including vision-language-action (VLA) models and world models. </div>
       <div class="cv-timeline__detail">Designed a robust visual-inertial navigation system and an active perception framework leveraging uncertainty-aware learning-based representations.</div>
       <div class="cv-timeline__detail">Built large-scale urban scene reconstruction pipelines using neural scene representations.</div>
     </div>
@@ -113,8 +114,8 @@ redirect_from:
     <h2>Professional Activities</h2>
   </div>
   <ul class="cv-activities">
-    <li>organizer, RSS 2023 Workshop on <em>Inference and Decision Making for Autonomous Vehicles (IDMAV)</em></li>
-    <li>Reviewer — ICML, RA-L, L-CSS</li>
+    <li>organizer — IROS 2026 Workshop on <em>Rethinking Uncertainty for Modern Robotics Paradigms</em>, RSS 2023 Workshop on <em>Inference and Decision Making for Autonomous Vehicles (IDMAV)</em></li>
+    <li>Reviewer — T-RO, NeurIPS, ICML, RA-L, L-CSS</li>
   </ul>
 </div>
 

@@ -1,7 +1,7 @@
 ---
-title: "Pseudospectral Method-based Safe Motion Planning for Quadrotors in a Cluttered Environment"
-authors: "Juyeop Han*, Min-Jea Tahk and Han-Lim Choi"
-venue: "AIAA SCITECH Forum"
+title: "Pseudospectral method-based safe motion planning for quadrotors in a cluttered environment"
+authors: "Juyeop Han, Min-jea Tahk and Han-Lim Choi"
+venue: "AIAA Science and Technology Forum (Scitech)"
 year: "2022"
 status: "published"
 arxiv: "https://arc.aiaa.org/doi/abs/10.2514/6.2022-2545"

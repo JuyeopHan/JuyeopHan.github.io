@@ -21,6 +21,16 @@ I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac
 ## News
 
 <div class="news-item">
+  <span class="news-date">Jun 2025</span>
+  <span class="news-content">Our paper on <em><a href="https://arxiv.org/abs/2507.07467">SCREP</a></em> and workshop on <em><a href="https://rethinking-uncertainty.github.io/">Rethinking Uncertainty for Modern Robotics Paradigms</a></em> have been accepted at IROS 2026.</span>
+</div>
+
+<div class="news-item">
+  <span class="news-date">May 2025</span>
+  <span class="news-content">Our paper on <em><a href="https://ieeexplore.ieee.org/abstract/document/11554159">Construction of Digital Terrain Maps From Multiview Satellite Imagery Using Neural Volume Rendering</a></em> has been accepted at T-AES.</span>
+</div>
+
+<div class="news-item">
   <span class="news-date">Jan 2025</span>
   <span class="news-content">Our paper on <em><a href="https://openaccess.thecvf.com/content/WACV2025W/GeoCV/html/Han_CaLiSa-NeRF_Neural_Radiance_Field_with_Pinhole_Camera_Images_LiDAR_point_WACVW_2025_paper.html">CaLiSa-NeRF</a></em> has been published at WACV 2025 GeoCV Workshop.</span>
 </div>
@@ -47,7 +57,7 @@ I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac
 
 <div class="news-item">
   <span class="news-date">Mar 2023</span>
-  <span class="news-content">Our proposal on RSS workshop <em><a href="https://sites.google.com/view/idmav-workshop-rss-2023/home">IDMAV</a></em> has been accepted.</span>
+  <span class="news-content">Our proposal on RSS <em><a href="https://sites.google.com/view/idmav-workshop-rss-2023/home">IDMAV</a></em> workshop has been accepted.</span>
 </div>
 
 <div class="news-item">
