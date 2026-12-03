@@ -57,6 +57,10 @@
         <a href="{{ post.arxiv }}" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
       {% endif %}
 
+      {% if post.links_to_website != "" and post.links_to_website != "N/A" and post.links_to_website != nil %}
+        <a href="{{ post.links_to_website | escape }}" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+      {% endif %}
+
       {% if post.links_to_code contains "," %}
         {% assign codes = post.links_to_code | split: ", " %}
         {% for code in codes %}

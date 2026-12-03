@@ -19,6 +19,7 @@ awards: "N/A"
 notes: ""
 include_on_website: true
 image: "uaflow26.png"
+links_to_website: "https://juyeophan.github.io/ua-flow-web/"
 links_to_code: "https://github.com/JuyeopHan/UA-Flow"
 links_to_video: ""
 collection: publications
