@@ -15,7 +15,7 @@ I study **uncertainty in generative models** and how to use it to make better de
 <div class="research-interests" markdown="1">
 ### Research Interests
 
-1. **Uncertainty quantification.** I develop methods to estimate predictive uncertainty, with a focus on generative models. I study what these estimates reveal about when models are likely to fail and why.
+1. **Uncertainty quantification.** I develop methods for quantifying predictive uncertainty, particularly in generative models. I use these estimates to identify conditions under which models are likely to fail and to investigate the factors that contribute to those failures.
 2. **Decision-making under uncertainty.** I explore how models can use uncertainty to decide when to reason further and how uncertainty estimates can guide reinforcement learning.
 </div>
 
