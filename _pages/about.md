@@ -8,12 +8,15 @@ redirect_from:
   - /about.html
 ---
 
-I am Juyeop Han, a Ph.D. candidate at [MIT LIDS](https://lids.mit.edu/) and a member of [AERA Lab](https://aera.mit.edu/), advised by Prof. [Sertac Karaman](https://karaman.mit.edu/). My research focuses on building **reliable and trustworthy machine learning** for autonomous systems, with an emphasis on understanding *when and why* models fail and *how* to leverage this information for safe and generalizable autonomy.
+I am Juyeop Han, a Ph.D. candidate at [MIT LIDS](https://lids.mit.edu/) and a member of [AERA Lab](https://aera.mit.edu/), advised by Prof. [Sertac Karaman](https://karaman.mit.edu/).
+
+I study **uncertainty in generative models** and how to use it to make better decisions. My goal is to improve both model performance and the reliability of decisions that depend on model predictions. I am particularly interested in settings where reliability is essential, including robotics and autonomous systems.
 
 <div class="research-interests" markdown="1">
 ### Research Interests
-1. **Uncertainty Quantification (UQ)** — Developing principled methods to quantify predictive uncertainty in deep neural networks and generative models, enabling systems to know what they don't know.
-2. **Reliable and Generalizable Robot Learning** — Leveraging uncertainty-aware models to build generalizable and robust perception and decision-making systems for autonomous robots operating in unstructured environments.
+
+1. **Uncertainty quantification.** I develop methods to estimate predictive uncertainty, with a focus on generative models. I study what these estimates reveal about when models are likely to fail and why.
+2. **Decision-making under uncertainty.** I explore how models can use uncertainty to decide when to reason further and how uncertainty estimates can guide reinforcement learning.
 </div>
 
 I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac.kr/) advised by Prof. [Han-Lim Choi](https://lics.kaist.ac.kr/) and BS degree in Mechanical Engineering (*Summa Cum Laude*) at Seoul National University ([SNU](https://www.snu.ac.kr/)) under the supervision of Prof. [Sung-hoon Ahn](https://fab.snu.ac.kr/team/professor.php). I worked as a visiting scholar at University of Colorado Boulder ([CU Boulder](https://www.colorado.edu/)), where I collaborated with Prof. [Zachary Sunberg](https://zachary.sunberg.net/) between October 2022 and February 2023.
@@ -21,7 +24,7 @@ I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac
 ## News
 
 <div class="news-item">
-  <span class="news-date">Jun 2025</span>
+  <span class="news-date">Jun 2026</span>
   <span class="news-content">Our paper on <em><a href="https://arxiv.org/abs/2507.07467">SCREP</a></em> and workshop on <em><a href="https://rethinking-uncertainty.github.io/">Rethinking Uncertainty for Modern Robotics Paradigms</a></em> have been accepted at IROS 2026.</span>
 </div>
 
