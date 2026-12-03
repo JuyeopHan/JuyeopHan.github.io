@@ -8,16 +8,19 @@ redirect_from:
   - /about.html
 ---
 
+<div class="about-content" markdown="1">
+
 I am Juyeop Han, a Ph.D. candidate at [MIT LIDS](https://lids.mit.edu/) and a member of [AERA Lab](https://aera.mit.edu/), advised by Prof. [Sertac Karaman](https://karaman.mit.edu/).
 
 I study **uncertainty in generative models** and how to use it to make better decisions. My goal is to improve both model performance and the reliability of decisions that depend on model predictions. I am particularly interested in settings where reliability is essential, including robotics and autonomous systems.
 
-<div class="research-interests" markdown="1">
-### Research Interests
+<section class="research-interests" markdown="1">
+## Research Interests
 
-1. **Uncertainty quantification.** I develop methods for quantifying predictive uncertainty, particularly in generative models. I use these estimates to identify conditions under which models are likely to fail and to investigate the factors that contribute to those failures.
-2. **Decision-making under uncertainty.** I explore how models can use uncertainty to decide when to reason further and how uncertainty estimates can guide reinforcement learning.
-</div>
+**Uncertainty quantification.** I develop methods for quantifying predictive uncertainty, particularly in generative models. I use these estimates to identify conditions under which models are likely to fail and to investigate the factors that contribute to those failures.
+
+**Decision-making under uncertainty.** I explore how models can use uncertainty to decide when to reason further and how uncertainty estimates can guide reinforcement learning.
+</section>
 
 I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac.kr/) advised by Prof. [Han-Lim Choi](https://lics.kaist.ac.kr/) and BS degree in Mechanical Engineering (*Summa Cum Laude*) at Seoul National University ([SNU](https://www.snu.ac.kr/)) under the supervision of Prof. [Sung-hoon Ahn](https://fab.snu.ac.kr/team/professor.php). I worked as a visiting scholar at University of Colorado Boulder ([CU Boulder](https://www.colorado.edu/)), where I collaborated with Prof. [Zachary Sunberg](https://zachary.sunberg.net/) between October 2022 and February 2023.
 
@@ -29,7 +32,7 @@ I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac
 </div>
 
 <div class="news-item">
-  <span class="news-date">May 2025</span>
+  <span class="news-date">May 2026</span>
   <span class="news-content">Our paper on <em><a href="https://ieeexplore.ieee.org/abstract/document/11554159">Construction of Digital Terrain Maps From Multiview Satellite Imagery Using Neural Volume Rendering</a></em> has been accepted at T-AES.</span>
 </div>
 
@@ -71,4 +74,6 @@ I received my MS degree in Aerospace Engineering at [KAIST](https://www.kaist.ac
 <div class="news-item">
   <span class="news-date">Jan 2023</span>
   <span class="news-content">My paper on <em><a href="https://arxiv.org/abs/2209.07764">DS-K3DOM</a></em> has been accepted at ICRA 2023.</span>
+</div>
+
 </div>

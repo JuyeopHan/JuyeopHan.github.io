@@ -54,25 +54,25 @@
 
     <div class="pub-card__links">
       {% if post.arxiv != "" and post.arxiv != "N/A" and post.arxiv != nil %}
-        <a href="{{ post.arxiv }}" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
+        <a href="{{ post.arxiv }}" target="_blank">Paper</a>
       {% endif %}
 
       {% if post.links_to_website != "" and post.links_to_website != "N/A" and post.links_to_website != nil %}
-        <a href="{{ post.links_to_website | escape }}" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+        <a href="{{ post.links_to_website | escape }}" target="_blank" rel="noopener">Website</a>
       {% endif %}
 
       {% if post.links_to_code contains "," %}
         {% assign codes = post.links_to_code | split: ", " %}
         {% for code in codes %}
           {% assign code_info = code | split: ": " %}
-          <a href="{{ code_info.last }}" target="_blank"><i class="fas fa-code"></i> {{ code_info.first }}</a>
+          <a href="{{ code_info.last }}" target="_blank">{{ code_info.first }}</a>
         {% endfor %}
       {% elsif post.links_to_code != "" and post.links_to_code != "N/A" and post.links_to_code != nil %}
-        <a href="{{ post.links_to_code }}" target="_blank"><i class="fas fa-code"></i> Code</a>
+        <a href="{{ post.links_to_code }}" target="_blank">Code</a>
       {% endif %}
 
       {% if post.links_to_video != "" and post.links_to_video != "N/A" and post.links_to_video != nil %}
-        <a href="{{ post.links_to_video }}" target="_blank"><i class="fas fa-film"></i> Video</a>
+        <a href="{{ post.links_to_video }}" target="_blank">Video</a>
       {% endif %}
     </div>
   </div>
